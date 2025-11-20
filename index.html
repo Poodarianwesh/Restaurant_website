@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome for star icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-container container">
+      <input type="checkbox" id="menu-toggle">
+
+      <!-- Hamburger icon -->
+      <div class="hamburger-lines">
+        <span class="line line1"></span>
+        <span class="line line2"></span>
+        <span class="line line3"></span>
+      </div>
+
+      <!-- Logo -->
+      <h1 class="logo">Restaurant</h1>
+
+      <!-- Menu items -->
+      <ul class="menu-items">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#food">Category</a></li>
+        <li><a href="#food-menu">Menu</a></li>
+        <li><a href="#testimonials">Testimonial</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#cart">Cart</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Showcase Section -->
+  <section class="showcase-area" id="showcase">
+    <div class="showcase-container">
+      <h1 class="main-title" id="home">Eat Right Food</h1>
+      <p>Eat Healthy, it is good for our health.</p>
+      <a href="#food-menu" class="btn btn-primary">Menu</a>
+    </div>
+  </section>
+
+  <!-- Food Categories (Filters) -->
+  <section id="food">
+    <h2>Types of food</h2>
+    <div class="food-container container">
+
+      <!-- Veg -->
+      <div class="food-type" data-filter="veg">
+        <div class="img-container">
+          <img decoding="async" src="https://i.postimg.cc/yxThVPXk/food1.jpg" alt="Veg Items" />
+          <div class="img-content">
+            <h3>Veg</h3>
+            <a href="https://en.wikipedia.org/wiki/Vegetable" class="btn btn-primary" target="_blank" rel="nofollow noopener">learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Non-veg -->
+      <div class="food-type" data-filter="non-veg">
+        <div class="img-container">
+          <img decoding="async" src="https://i.postimg.cc/Nffm6Rkk/food2.jpg" alt="Non-veg Items" />
+          <div class="img-content">
+            <h3>Non-veg</h3>
+            <a href="https://en.wikipedia.org/wiki/Chicken_curry" class="btn btn-primary" target="_blank" rel="nofollow noopener">learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Biryanis -->
+      <div class="food-type" data-filter="biryani">
+        <div class="img-container">
+          <img decoding="async" src="https://i.postimg.cc/76ZwsPsd/food3.jpg" alt="Biryanis" />
+          <div class="img-content">
+            <h3>Biryanis</h3>
+            <a href="https://en.wikipedia.org/wiki/Biryani" class="btn btn-primary" target="_blank" rel="nofollow noopener">learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Snacks -->
+      <div class="food-type" data-filter="snacks">
+        <div class="img-container">
+          <!-- reusing samosa image from your original menu -->
+          <img decoding="async" src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Snacks" />
+          <div class="img-content">
+            <h3>Snacks</h3>
+            <a href="https://en.wikipedia.org/wiki/Indian_snacks" class="btn btn-primary" target="_blank" rel="nofollow noopener">learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="food-type" data-filter="desserts">
+        <div class="img-container">
+          <!-- reusing your paav bhaji image (looks like a rich plate) -->
+          <img decoding="async" src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Desserts" />
+          <div class="img-content">
+            <h3>Desserts</h3>
+            <a href="https://en.wikipedia.org/wiki/Indian_sweets" class="btn btn-primary" target="_blank" rel="nofollow noopener">learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beverages -->
+      <div class="food-type" data-filter="beverages">
+        <div class="img-container">
+          <!-- reusing your pani puri image -->
+          <img decoding="async" src="https://plus.unsplash.com/premium_photo-1691030658159-e8e29b2b12b9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Beverages" />
+          <div class="img-content">
+            <h3>Beverages</h3>
+            <a href="https://en.wikipedia.org/wiki/Indian_beverage" class="btn btn-primary" target="_blank" rel="nofollow noopener">learn more</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Food Menu with Category Titles -->
+  <section id="food-menu">
+    <h2 class="food-menu-heading">Food Menu</h2>
+    <div class="food-menu-container container">
+
+      <!-- Biryanis -->
+      <div class="menu-category" data-category-group="biryani">
+        <h3 class="menu-category-title">Biryanis</h3>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Chicken Biryani" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 1</h2>
+            <p>Chicken Biryani</p>
+            <p class="food-price">Price: &#8377; 260</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Chicken Biryani" data-price="260">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Chicken Biryani" data-price="260">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Mutton Biryani" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 2</h2>
+            <p>Mutton Biryani</p>
+            <p class="food-price">Price: &#8377; 320</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Mutton Biryani" data-price="320">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Mutton Biryani" data-price="320">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Veg Biryani" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 3</h2>
+            <p>Veg Biryani</p>
+            <p class="food-price">Price: &#8377; 180</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Veg Biryani" data-price="180">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Veg Biryani" data-price="180">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Veg Curries -->
+      <div class="menu-category" data-category-group="veg">
+        <h3 class="menu-category-title">Veg Curries</h3>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://plus.unsplash.com/premium_photo-1691030658788-41d188eabb64?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Paneer Butter Masala" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 4</h2>
+            <p>Paneer Butter Masala</p>
+            <p class="food-price">Price: &#8377; 220</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Paneer Butter Masala" data-price="220">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Paneer Butter Masala" data-price="220">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Dal Tadka" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 5</h2>
+            <p>Dal Tadka</p>
+            <p class="food-price">Price: &#8377; 160</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Dal Tadka" data-price="160">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Dal Tadka" data-price="160">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Non-veg Curries -->
+      <div class="menu-category" data-category-group="non-veg">
+        <h3 class="menu-category-title">Non-veg Curries</h3>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Butter Chicken" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 6</h2>
+            <p>Butter Chicken</p>
+            <p class="food-price">Price: &#8377; 280</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Butter Chicken" data-price="280">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Butter Chicken" data-price="280">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Fish Curry" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 7</h2>
+            <p>Fish Curry</p>
+            <p class="food-price">Price: &#8377; 250</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Fish Curry" data-price="250">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Fish Curry" data-price="250">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Snacks -->
+      <div class="menu-category" data-category-group="snacks">
+        <h3 class="menu-category-title">Snacks</h3>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Samosa" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 8</h2>
+            <p>Samosa</p>
+            <p class="food-price">Price: &#8377; 50</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Samosa" data-price="50">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Samosa" data-price="50">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://plus.unsplash.com/premium_photo-1691030658159-e8e29b2b12b9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Pani Puri" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 9</h2>
+            <p>Pani Puri</p>
+            <p class="food-price">Price: &#8377; 100</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Pani Puri" data-price="100">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Pani Puri" data-price="100">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category" data-category-group="desserts">
+        <h3 class="menu-category-title">Desserts</h3>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Gulab Jamun" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 10</h2>
+            <p>Gulab Jamun</p>
+            <p class="food-price">Price: &#8377; 90</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Gulab Jamun" data-price="90">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Gulab Jamun" data-price="90">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://plus.unsplash.com/premium_photo-1691030658788-41d188eabb64?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Gajar Ka Halwa" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 11</h2>
+            <p>Gajar Ka Halwa</p>
+            <p class="food-price">Price: &#8377; 120</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Gajar Ka Halwa" data-price="120">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Gajar Ka Halwa" data-price="120">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beverages -->
+      <div class="menu-category" data-category-group="beverages">
+        <h3 class="menu-category-title">Beverages</h3>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Masala Chai" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 12</h2>
+            <p>Masala Chai</p>
+            <p class="food-price">Price: &#8377; 40</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Masala Chai" data-price="40">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Masala Chai" data-price="40">Order Now</button>
+          </div>
+        </div>
+
+        <div class="food-menu-item">
+          <div class="food-img">
+            <img decoding="async" src="https://plus.unsplash.com/premium_photo-1691030658159-e8e29b2b12b9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Sweet Lassi" />
+          </div>
+          <div class="food-description">
+            <h2 class="food-titile">Item 13</h2>
+            <p>Sweet Lassi</p>
+            <p class="food-price">Price: &#8377; 80</p>
+            <button class="btn btn-primary add-to-cart-btn" data-name="Sweet Lassi" data-price="80">Add to Cart</button>
+            <button class="btn btn-secondary order-now-btn" data-name="Sweet Lassi" data-price="80">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section id="cart">
+    <h2 class="cart-heading">Your Cart</h2>
+    <div class="cart-container container">
+      <div class="cart-table-wrapper">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Item</th>
+              <th>Qty</th>
+              <th>Price (₹)</th>
+              <th>Subtotal (₹)</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="cart-items">
+            <!-- Cart rows added in script.js file -->
+          </tbody>
+        </table>
+      </div>
+      <div class="cart-summary">
+        <p>Total: ₹ <span id="cart-total">0.00</span></p>
+        <button class="btn btn-primary" id="place-order">Place Order</button>
+        <button class="btn btn-secondary" id="clear-cart">Clear Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2 class="testimonial-title">What Our Customers Say</h2>
+    <div class="testimonial-container container">
+      <div class="testimonial-box">
+        <div class="customer-detail">
+          <div class="customer-photo">
+            <img decoding="async" src="https://i.postimg.cc/5Nrw360Y/male-photo1.jpg" alt="" />
+            <p class="customer-name">Ross Lee</p>
+          </div>
+        </div>
+        <div class="star-rating">
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+        </div>
+        <p class="testimonial-text">
+          Good Quality food
+        </p>
+      </div>
+
+      <div class="testimonial-box">
+        <div class="customer-detail">
+          <div class="customer-photo">
+            <img decoding="async" src="https://i.postimg.cc/sxd2xCD2/female-photo1.jpg" alt="" />
+            <p class="customer-name">Amelia Watson</p>
+          </div>
+        </div>
+        <div class="star-rating">
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+        </div>
+        <p class="testimonial-text">
+          Nice Taste
+        </p>
+      </div>
+
+      <div class="testimonial-box">
+        <div class="customer-detail">
+          <div class="customer-photo">
+            <img decoding="async" src="https://i.postimg.cc/fy90qvkV/male-photo3.jpg" alt="" />
+            <p class="customer-name">Ben Roy</p>
+          </div>
+        </div>
+        <div class="star-rating">
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+          <span class="fa fa-star checked"></span>
+        </div>
+        <p class="testimonial-text">
+          Luxury Restaurant with top quality food
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact-container container">
+      <div class="contact-img">
+        <img decoding="async" src="https://plus.unsplash.com/premium_photo-1661772253149-48ec033cf4b7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Contact" />
+      </div>
+
+      <div class="form-container">
+        <h2>Contact Us</h2>
+        <textarea cols="30" rows="6" placeholder="Write your message here..."></textarea>
+        <a href="#" class="btn btn-primary">Submit</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <h2>Restaurant &copy; all rights reserved</h2>
+  </footer>
+
+  <!-- Order Modal (Order Form) -->
+  <div id="order-modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Place Your Order</h2>
+      <form id="order-form">
+        <div class="form-group">
+          <label for="order-item">Item</label>
+          <input type="text" id="order-item" name="order-item" readonly>
+        </div>
+        <div class="form-group">
+          <label for="order-qty">Quantity</label>
+          <input type="number" id="order-qty" name="order-qty" min="1" value="1">
+        </div>
+        <div class="form-group">
+          <label for="customer-name">Your Name</label>
+          <input type="text" id="customer-name" name="customer-name" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label for="customer-phone">Phone</label>
+          <input type="tel" id="customer-phone" name="customer-phone" placeholder="Enter your phone number">
+        </div>
+        <div class="form-group">
+          <label for="customer-address">Address</label>
+          <textarea id="customer-address" name="customer-address" rows="3" placeholder="Enter your address"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Popup Message -->
+  <div id="order-popup" class="popup hidden">
+    <p id="popup-message"></p>
+  </div>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
